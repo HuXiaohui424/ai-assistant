@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+textarea,
+button {
+  resize: none;
+  outline: none;
+  border: none;
+  background-color: transparent;
+}
+
+@font-face {
+  font-family: 'iconfont';
+  src:
+    url('iconfont.woff2?t=1763621094201') format('woff2'),
+    url('iconfont.woff?t=1763621094201') format('woff'),
+    url('iconfont.ttf?t=1763621094201') format('truetype');
+}
